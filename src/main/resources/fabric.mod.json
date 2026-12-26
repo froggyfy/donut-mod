@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "donutgiveaway",
+  "version": "1.0.0",
+  "name": "Donut Panel",
+  "description": "Профит за день и раздачи, меню на B.",
+  "environment": "client",
+  "entrypoints": { "client": ["gw.Giveaway"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
